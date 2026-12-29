@@ -10568,7 +10568,7 @@ html[dir=ltr] #u4-hero .h-ticks i.on::after{transform-origin:0 50%}
 @media (max-width:760px){#u4-hero .h-cap{display:none}#u4-hero .h-ticks{bottom:70px;left:50%;transform:translateX(-50%);inset-inline-start:auto}}
 @media (prefers-reduced-motion:reduce){#u4-hero .h-mark path{animation:none;stroke-dashoffset:0}#u4-hero .h-mark line,#u4-hero .h-t,#u4-hero .h-tag{animation:none;transform:none;opacity:1}#u4-hero .h-s.mv{animation:none}}
 /* ---- כלי חתך A–B (29.12) ---- */
-#u4-secbtn{position:fixed;z-index:40;inset-inline-start:auto;left:16px;bottom:92px;display:none;align-items:center;gap:8px;background:#F7F5F0;color:#263F59;border:1.5px solid #263F59;border-radius:999px;padding:7px 14px;font:700 13px/1 Heebo,sans-serif;cursor:pointer;box-shadow:0 2px 10px rgba(38,63,89,.15)}
+#u4-secbtn{position:fixed;z-index:40;inset-inline-start:auto;left:58px;bottom:40px;display:none;align-items:center;gap:8px;background:#F7F5F0;color:#263F59;border:1.5px solid #263F59;border-radius:999px;padding:7px 14px;font:700 13px/1 Heebo,sans-serif;cursor:pointer;box-shadow:0 2px 10px rgba(38,63,89,.15)}
 #u4-secbtn span{font-size:12px;letter-spacing:.04em}
 #u4-secbtn[aria-pressed="true"]{background:#263F59;color:#F7F5F0}
 #u4-secbtn:focus-visible{outline:2px solid #4D80B4;outline-offset:3px}
@@ -11584,7 +11584,7 @@ body.u4-story #u4-secp{width:min(860px,calc(100vw - var(--card-w) - 110px))}
     D.docs.forEach((d) => { d.ch = CHMAP[d.ch] || d.ch; });
     const xb = document.createElement('div'); xb.id = 'u4-xbar'; xb.className = 'ui2-noi18n'; xb.setAttribute('role', 'group'); document.body.appendChild(xb);
     ['u4-view', 'u4-idx'].forEach((id) => { const d = document.createElement('dialog'); d.id = id; d.className = 'u4-dlg ui2-noi18n'; d.setAttribute('aria-labelledby', id === 'u4-view' ? 'u4-v-t' : 'u4-i-t'); document.body.appendChild(d); });
-    buildTop(); ensureLayers(); buildMarkers(); buildCol(); retextCol(); buildEntry(); wireKeys(); try { secInit(); } catch (e) { console.error('sec', e); }
+    buildTop(); ensureLayers(); buildMarkers(); buildCol(); retextCol(); buildEntry(); wireKeys(); try { secInit(); } catch (e) { console.error('sec', e); } try { if (window.heritage3d && !window.heritage3d.state.on) window.heritage3d.toggle(true); } catch (e) { console.error('hm', e); }
     new MutationObserver(() => relang()).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
     addEventListener('beforeunload', saveExplore); map.on('moveend', () => { if (S.mode === 'explore') { clearTimeout(init.k); init.k = setTimeout(saveExplore, 600); } });
     addEventListener('resize', () => { if (S.mode === 'story') onScroll(); });
